@@ -1,0 +1,26 @@
+.half{
+    width:40%;
+    float:left;
+    margin-left:5%;
+    margin-bottom: 5%;
+    box-shadow:10px 10px 40px grey;
+    height: 200px;
+    padding: 20px;
+}
+#border{
+    border-left: 7px solid red;
+} 
+#border2{
+    border-left:7px solid black;
+}
+table{
+    border-collapse: collapse;
+    margin-left: 50px;
+    width:500px;
+    height: 300px;
+
+}
+td,th{
+    border: 1px solid black;
+    padding: 5px;
+}
